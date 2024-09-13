@@ -1,4 +1,4 @@
-**Languages: [English](README.md), [中文](README_zh_TW.md).**  
+**Languages: [English](Home), [中文](Home_TW).**  
 # HSWM projection
 ### HSWM - High School WingMan ( Integrated Website Platform of Teaching Site )
 
